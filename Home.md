@@ -29,4 +29,7 @@ http://inventwithpython.com/hacking/chapters/ Ciphers
 
 http://inventwithpython.com/chapters/ Invent computer game
 
+## **Economics:**
 
+
+## **Math:**
