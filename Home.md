@@ -1,4 +1,15 @@
+**# Useful links and books on Python**
 
+Contents
+
+1. Common
+2. Programming
+3. Data Science & Machine Learning
+4. Physics
+5. Mathematics
+6. Economics
+7. Information Theory and Data Transmission
+8. Applications and Games
 
 ## **Common:**
 
@@ -21,6 +32,11 @@ http://qutip.org/ open quantum systems MUST USE
 
 http://nbviewer.jupyter.org/github/jrjohansson/qutip-lectures/tree/master/  Addition to previous
 
+## **Economics:**
+lectures.quantecon.org
+
+## **Math:**
+
 ## **Information Theory and Data Transmission:**
 
 http://inventwithpython.com/hacking/chapters/ Ciphers
@@ -29,7 +45,4 @@ http://inventwithpython.com/hacking/chapters/ Ciphers
 
 http://inventwithpython.com/chapters/ Invent computer game
 
-## **Economics:**
 
-
-## **Math:**
