@@ -12,7 +12,7 @@ https://pythonprogramming.net MUST READ
 
 http://pythontutor.com/ what the computer is doing step-by-step as it executes programs
 
-**Data Science & Machine Learning:**
+## **Data Science & Machine Learning:**
 
 
 ## **Physics:**
