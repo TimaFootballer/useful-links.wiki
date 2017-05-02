@@ -1,4 +1,4 @@
-**# Useful links and books on Python**
+# **Useful links and books on Python**
 
 Contents
 
