@@ -27,6 +27,8 @@ http://pythontutor.com/ what the computer is doing step-by-step as it executes p
 
 https://www.quantstart.com/articles/Top-5-Essential-Books-for-Python-Machine-Learning
 
+https://github.com/rasbt/python-machine-learning-book
+
 ## **Physics:**
 
 http://qutip.org/ open quantum systems MUST USE
