@@ -25,6 +25,7 @@ http://pythontutor.com/ what the computer is doing step-by-step as it executes p
 
 ## **Data Science & Machine Learning:**
 
+https://www.quantstart.com/articles/Top-5-Essential-Books-for-Python-Machine-Learning
 
 ## **Physics:**
 
