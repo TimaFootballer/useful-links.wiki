@@ -29,6 +29,11 @@ https://www.quantstart.com/articles/Top-5-Essential-Books-for-Python-Machine-Lea
 
 https://github.com/rasbt/python-machine-learning-book
 
+http://www-star.st-and.ac.uk/~pw31/CompAstro/IntroToPython.pdf
+
+http://www3.canisius.edu/~yany/python/Python4DataAnalysis.pdf
+
+
 ## **Physics:**
 
 http://qutip.org/ open quantum systems MUST USE
