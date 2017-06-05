@@ -54,3 +54,6 @@ http://inventwithpython.com/hacking/chapters/ Ciphers
 http://inventwithpython.com/chapters/ Invent computer game
 
 
+## **Predicting Rare Events:**
+http://www-users.cs.umn.edu/~aleks/pakdd04_tutorial.pdf
+
